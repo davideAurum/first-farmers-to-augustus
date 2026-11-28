@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>First Farmers to Augustus: A Course in Ancient History</title>
+    <link>https://davideaurum.github.io/first-farmers-to-augustus/AvfuGNkt8ng50XrW6AMtaMA3/feed.xml</link>
+    <atom:link href="https://davideaurum.github.io/first-farmers-to-augustus/AvfuGNkt8ng50XrW6AMtaMA3/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A personal audio course on the ancient world, from the first farmers to Augustus. Each episode is researched from recent scholarship and primary sources in translation, with a segment on how we know what we know. Narrated with a synthetic (text-to-speech) voice. Private feed, not for distribution.</description>
+    <language>en-gb</language>
+    <itunes:author>Personal course</itunes:author>
+    <itunes:image href="https://davideaurum.github.io/first-farmers-to-augustus/AvfuGNkt8ng50XrW6AMtaMA3/cover.jpg"/>
+    <itunes:category text="History"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Module 1: Before the Cities (c. 10,000–4000 BCE)</title>
+      <guid isPermaLink="false">ancient-history-m01-before-the-cities</guid>
+      <pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/first-farmers-to-augustus/AvfuGNkt8ng50XrW6AMtaMA3/m01-before-the-cities.mp3" length="12218832" type="audio/mpeg"/>
+      <itunes:duration>2036</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+      <description>The course begins with a 14,400-year-old crumb of bread, baked by people who had never farmed. From Göbekli Tepe's monuments built by hunter-gatherers, to the taming of wheat, goats and cattle, to Çatalhöyük, a town with no streets, and the painted pots of the Ubaid on the road to Sumer. Also an introduction to the course and how it handles evidence.
+
+Questions to think about:
+
+1. At Göbekli Tepe, hunter-gatherers built monuments before anyone farmed. Was farming about food, or about people coming together?
+
+2. Çatalhöyük held a thousand or more people for over a thousand years with no sign of rulers. What held it together?
+
+3. Ancient DNA and new dating have overturned older conclusions. How much confidence should we put in today's?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>The course begins with a 14,400-year-old crumb of bread, baked by people who had never farmed. From Göbekli Tepe's monuments built by hunter-gatherers, to the taming of wheat, goats and cattle, to Çatalhöyük, a town with no streets, and the painted pots of the Ubaid on the road to Sumer. Also an introduction to the course and how it handles evidence.
+
+Questions to think about:
+
+1. At Göbekli Tepe, hunter-gatherers built monuments before anyone farmed. Was farming about food, or about people coming together?
+
+2. Çatalhöyük held a thousand or more people for over a thousand years with no sign of rulers. What held it together?
+
+3. Ancient DNA and new dating have overturned older conclusions. How much confidence should we put in today's?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Module 2: Sumer, the First Cities (c. 4000–2350 BCE)</title>
+      <guid isPermaLink="false">ancient-history-m02-sumer-the-first-cities</guid>
+      <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/first-farmers-to-augustus/AvfuGNkt8ng50XrW6AMtaMA3/m02-sumer-the-first-cities.mp3" length="10163808" type="audio/mpeg"/>
+      <itunes:duration>1694</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>2</itunes:episode>
+      <description>A clay receipt for beer from Uruk carries what may be the first personal name in history: Kushim. The rise of Uruk, the invention of writing, the Uruk expansion and the question of who the Sumerians were, a land of rival city-states, the death pits of Ur, and the first recorded war, between Lagash and Umma.
+
+Questions to think about:
+
+1. Writing was invented to keep accounts, not to tell stories. What does that suggest about what early cities needed?
+
+2. Was the Uruk expansion colonisation, trade, or imitation? What evidence would tell them apart?
+
+3. We know the Lagash–Umma war almost entirely from one side. What would you trust, and what would you doubt?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>A clay receipt for beer from Uruk carries what may be the first personal name in history: Kushim. The rise of Uruk, the invention of writing, the Uruk expansion and the question of who the Sumerians were, a land of rival city-states, the death pits of Ur, and the first recorded war, between Lagash and Umma.
+
+Questions to think about:
+
+1. Writing was invented to keep accounts, not to tell stories. What does that suggest about what early cities needed?
+
+2. Was the Uruk expansion colonisation, trade, or imitation? What evidence would tell them apart?
+
+3. We know the Lagash–Umma war almost entirely from one side. What would you trust, and what would you doubt?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Optional: Rivers, Coasts and Climate 1. The Wandering Euphrates</title>
+      <guid isPermaLink="false">ancient-history-opt-rivers-1-wandering-euphrates</guid>
+      <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/first-farmers-to-augustus/AvfuGNkt8ng50XrW6AMtaMA3/opt-rivers-1-wandering-euphrates.mp3" length="9620928" type="audio/mpeg"/>
+      <itunes:duration>1603</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <description>Ur was a great river port. Today the Euphrates runs sixteen kilometres away. Why are so many Sumerian cities now in the middle of nowhere? Rivers that jump their banks, a coastline that moved, water wars between cities, and the much-debated theory that salt ruined the fields. Best heard after Module 2.
+
+Questions to think about:
+
+1. If you were a Sumerian king, what could you do to keep your city's water, and what was beyond your power?
+
+2. What evidence would show that salt, rather than something else, made people abandon land?
+
+3. Lagash said its war with Umma was about a god's field. We say it was about water. Is one more true?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>Ur was a great river port. Today the Euphrates runs sixteen kilometres away. Why are so many Sumerian cities now in the middle of nowhere? Rivers that jump their banks, a coastline that moved, water wars between cities, and the much-debated theory that salt ruined the fields. Best heard after Module 2.
+
+Questions to think about:
+
+1. If you were a Sumerian king, what could you do to keep your city's water, and what was beyond your power?
+
+2. What evidence would show that salt, rather than something else, made people abandon land?
+
+3. Lagash said its war with Umma was about a god's field. We say it was about water. Is one more true?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Module 3, Part 1: Before the Pharaohs (c. 5000–3000 BCE)</title>
+      <guid isPermaLink="false">ancient-history-m03a-before-the-pharaohs</guid>
+      <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/first-farmers-to-augustus/AvfuGNkt8ng50XrW6AMtaMA3/m03a-before-the-pharaohs.mp3" length="11443680" type="audio/mpeg"/>
+      <itunes:duration>1907</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>3</itunes:episode>
+      <description>In 1897, under a temple floor at Hierakonpolis, archaeologists found the Narmer Palette. Was Narmer a real person, and the first pharaoh? From the first farming villages on the Nile, through Badari and Naqada, early contacts and the first Egyptian writing, to Dynasty Zero, Narmer and Egypt's southern neighbour, Nubia.
+
+Questions to think about:
+
+1. What about the Nile's long, narrow valley might have made unity easier than in Mesopotamia?
+
+2. In Uruk, writing began with accounts. In Egypt, with names and prestige. What does that say about each society?
+
+3. Is the Narmer Palette a record of a real war, or a ritual image of kingship? Does it matter which?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>In 1897, under a temple floor at Hierakonpolis, archaeologists found the Narmer Palette. Was Narmer a real person, and the first pharaoh? From the first farming villages on the Nile, through Badari and Naqada, early contacts and the first Egyptian writing, to Dynasty Zero, Narmer and Egypt's southern neighbour, Nubia.
+
+Questions to think about:
+
+1. What about the Nile's long, narrow valley might have made unity easier than in Mesopotamia?
+
+2. In Uruk, writing began with accounts. In Egypt, with names and prestige. What does that say about each society?
+
+3. Is the Narmer Palette a record of a real war, or a ritual image of kingship? Does it matter which?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Module 3, Part 2: The Pyramid Age (c. 3100–2181 BCE)</title>
+      <guid isPermaLink="false">ancient-history-m03b-the-pyramid-age</guid>
+      <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/first-farmers-to-augustus/AvfuGNkt8ng50XrW6AMtaMA3/m03b-the-pyramid-age.mp3" length="9232416" type="audio/mpeg"/>
+      <itunes:duration>1539</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>4</itunes:episode>
+      <description>The oldest inscribed papyrus ever found is a logbook kept by Merer, a boat inspector ferrying stone for the Great Pyramid. The first kings, Djoser's step pyramid, Sneferu's experiments, Khufu, who really built the pyramids, the sun kings, voices of the Old Kingdom, Nubia and Kerma, and the end of the Old Kingdom around 2180 BCE.
+
+Questions to think about:
+
+1. The pyramid workers weren't slaves, but weren't volunteers either. Is "labour tax" a fair description?
+
+2. After Khufu, pyramids got smaller and temples richer. Decline, or changing priorities?
+
+3. When a disaster hits a state, what decides whether it survives or breaks apart?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>The oldest inscribed papyrus ever found is a logbook kept by Merer, a boat inspector ferrying stone for the Great Pyramid. The first kings, Djoser's step pyramid, Sneferu's experiments, Khufu, who really built the pyramids, the sun kings, voices of the Old Kingdom, Nubia and Kerma, and the end of the Old Kingdom around 2180 BCE.
+
+Questions to think about:
+
+1. The pyramid workers weren't slaves, but weren't volunteers either. Is "labour tax" a fair description?
+
+2. After Khufu, pyramids got smaller and temples richer. Decline, or changing priorities?
+
+3. When a disaster hits a state, what decides whether it survives or breaks apart?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Optional: Rivers, Coasts and Climate 2. Branches, Bays and a Lost River</title>
+      <guid isPermaLink="false">ancient-history-opt-rivers-2-branches-bays-lost-river</guid>
+      <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/first-farmers-to-augustus/AvfuGNkt8ng50XrW6AMtaMA3/opt-rivers-2-branches-bays-lost-river.mp3" length="12072096" type="audio/mpeg"/>
+      <itunes:duration>2012</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <description>Merer ferried stone by boat to a pyramid that now sits seven kilometres from the Nile. The river that built the pyramids, a capital chasing its river, the green Sahara, the Nile Delta's lost branches, the disputed lost river of the Indus civilisation, and Aegean harbours that silted into fields. Best heard after Module 3.
+
+Questions to think about:
+
+1. What modern things do we build in places only because of a river, coast or road that might not last?
+
+2. Some ancient monuments were moved and recycled. Does that change how you see ruins?
+
+3. Three serious studies tell three stories about the Ghaggar-Hakra. How would you explain that to a friend?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>Merer ferried stone by boat to a pyramid that now sits seven kilometres from the Nile. The river that built the pyramids, a capital chasing its river, the green Sahara, the Nile Delta's lost branches, the disputed lost river of the Indus civilisation, and Aegean harbours that silted into fields. Best heard after Module 3.
+
+Questions to think about:
+
+1. What modern things do we build in places only because of a river, coast or road that might not last?
+
+2. Some ancient monuments were moved and recycled. Does that change how you see ruins?
+
+3. Three serious studies tell three stories about the Ghaggar-Hakra. How would you explain that to a friend?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Optional: Rivers, Coasts and Climate 3. Droughts and Empires</title>
+      <guid isPermaLink="false">ancient-history-opt-rivers-3-droughts-and-empires</guid>
+      <pubDate>Wed, 25 Nov 2026 11:00:00 +0000</pubDate>
+      <enclosure url="https://davideaurum.github.io/first-farmers-to-augustus/AvfuGNkt8ng50XrW6AMtaMA3/opt-rivers-3-droughts-and-empires.mp3" length="9016416" type="audio/mpeg"/>
+      <itunes:duration>1503</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <description>A Sumerian poem, the Curse of Agade, blames the fall of the Akkadian Empire on angry gods and failed rain. Did a real drought bring it down? The case for and against the 4.2 and 3.2 kiloyear events, from Tell Leilan's dust to Egypt, the Indus and the Bronze Age collapse. Best heard after Module 8, but it stands on its own.
+
+Questions to think about:
+
+1. Divine anger and drought: are these explanations as different as they seem?
+
+2. Two careful studies reached opposite conclusions about the same event. What would settle it?
+
+3. Why did Egypt survive the crisis around 1200 BCE while the Hittites did not?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</description>
+      <itunes:summary>A Sumerian poem, the Curse of Agade, blames the fall of the Akkadian Empire on angry gods and failed rain. Did a real drought bring it down? The case for and against the 4.2 and 3.2 kiloyear events, from Tell Leilan's dust to Egypt, the Indus and the Bronze Age collapse. Best heard after Module 8, but it stands on its own.
+
+Questions to think about:
+
+1. Divine anger and drought: are these explanations as different as they seem?
+
+2. Two careful studies reached opposite conclusions about the same event. What would settle it?
+
+3. Why did Egypt survive the crisis around 1200 BCE while the Hittites did not?
+
+Narrated with a synthetic voice. Sources and disputed points are in the episode's source log.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
